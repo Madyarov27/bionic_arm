@@ -1,0 +1,47 @@
+Category,Item,Qty,Unit price (USD),Total (USD),Link,Status,Notes
+PCB,Custom PCB (JLCPCB 2-layer 56x90 mm),5,0.80,4.00,https://jlcpcb.com,Owned (ordered),Order Y2-14248109A; design in /pcb
+PCB,PCB 24h build upgrade,1,7.60,7.60,https://jlcpcb.com,Owned (ordered),
+PCB,JLCPCB DHL shipping,1,41.71,41.71,https://jlcpcb.com,Owned (ordered),
+Electronics,ESP32-S3-WROOM-1-N8 (C2913198),2,4.91,9.82,https://www.lcsc.com/product-detail/C2913198.html,Owned (ordered),1 spare
+Electronics,USB-C HRO TYPE-C-31-M-12 (C165948),5,0.17,0.85,https://www.lcsc.com/product-detail/C165948.html,Owned (ordered),
+Electronics,AMS1117-3.3 (C6186),5,0.20,1.00,https://www.lcsc.com/product-detail/C6186.html,Owned (ordered),
+Electronics,SS14 Schottky diode (C2480),50,0.019,0.95,https://www.lcsc.com/product-detail/C2480.html,Owned (ordered),
+Electronics,LED 0805 (C84256),50,0.013,0.65,https://www.lcsc.com/product-detail/C84256.html,Owned (ordered),
+Electronics,10k 0805 (C17414),100,0.003,0.30,https://www.lcsc.com/product-detail/C17414.html,Owned (ordered),
+Electronics,100k 0805 (C149504),100,0.004,0.40,https://www.lcsc.com/product-detail/C149504.html,Owned (ordered),
+Electronics,33k 0805 (C17633),100,0.003,0.30,https://www.lcsc.com/product-detail/C17633.html,Owned (ordered),
+Electronics,5.1k 0805 (C27834),100,0.003,0.30,https://www.lcsc.com/product-detail/C27834.html,Owned (ordered),
+Electronics,1k 0805 (C17513),100,0.003,0.30,https://www.lcsc.com/product-detail/C17513.html,Owned (ordered),
+Electronics,330R 0805 (C17630),100,0.005,0.50,https://www.lcsc.com/product-detail/C17630.html,Owned (ordered),
+Electronics,100nF 0805 (C49678),20,0.014,0.28,https://www.lcsc.com/product-detail/C49678.html,Owned (ordered),
+Electronics,1uF 0805 25V (C1712),60,0.031,1.86,https://www.lcsc.com/product-detail/C1712.html,Owned (ordered),
+Electronics,10uF 0805 (C15850),20,0.031,0.62,https://www.lcsc.com/product-detail/C15850.html,Owned (ordered),
+Electronics,22uF 0805 (C45783),20,0.092,1.84,https://www.lcsc.com/product-detail/C45783.html,Owned (ordered),
+Electronics,1000uF 10V radial (C2837828),10,0.062,0.62,https://www.lcsc.com/product-detail/C2837828.html,Owned (ordered),
+Electronics,Screw terminal 2P 5.08 mm (C8465),5,0.12,0.60,https://www.lcsc.com/product-detail/C8465.html,Owned (ordered),
+Electronics,Pin header 1x40 2.54 mm (C2337),5,0.16,0.80,https://www.lcsc.com/product-detail/C2337.html,Owned (ordered),
+Electronics,Tactile switch 6x6 THT (C136685),10,0.043,0.43,https://www.lcsc.com/product-detail/C136685.html,Owned (ordered),
+Electronics,LCSC DHL shipping,1,53.05,53.05,https://www.lcsc.com,Owned (ordered),Order WM2611280339
+Electronics,XL4015 5A DC-DC buck module,1,2.50,2.50,https://www.aliexpress.com/w/wholesale-xl4015-buck-module.html,To buy,"Servo power, set to 6.0 V"
+Actuators,MG995 metal-gear servo,5,6.00,30.00,https://www.aliexpress.com/w/wholesale-mg995-servo.html,To buy,Finger + thumb curl (forearm); local price may differ
+Actuators,SG90 micro servo,1,1.50,1.50,https://www.aliexpress.com/w/wholesale-sg90-servo.html,Owned,Thumb swing
+Sensors,MyoWare 2.0 Muscle Sensor,1,44.95,44.95,https://www.sparkfun.com/products/21265,To buy (requesting funding),
+Sensors,MyoWare shipping (FedEx International),1,59.19,59.19,https://www.sparkfun.com,To buy (requesting funding),Approx.
+Sensors,CJMCU-8232 (AD8232) ECG/EMG module,1,3.00,3.00,https://www.aliexpress.com/w/wholesale-ad8232-module.html,Owned,Stand-in until MyoWare is funded
+Sensors,Gel electrodes (50 pack),1,4.00,4.00,https://www.aliexpress.com/w/wholesale-ecg-electrodes-50pcs.html,To buy,Local pharmacy also fine
+Power,AOVOLT 2S 7.4V 5200mAh LiPo (XT60),1,25.00,25.00,https://www.aliexpress.com/w/wholesale-2s-lipo-5200mah-hard-case.html,Owned,
+Power,2S LiPo balance charger,1,15.00,15.00,https://www.aliexpress.com/w/wholesale-lipo-balance-charger.html,To buy,Skip if you already have one
+Power,XT60 connectors + inline power switch,1,3.00,3.00,https://www.aliexpress.com/w/wholesale-xt60-switch.html,To buy,
+Power,Silicone wire 18AWG + 22AWG,1,4.00,4.00,https://www.aliexpress.com/w/wholesale-silicone-wire-18awg.html,To buy,
+Mechanical,PETG filament 1 kg (prints ~600 g),1,18.00,18.00,https://www.aliexpress.com/w/wholesale-petg-filament-1kg.html,To buy,Or local print service
+Mechanical,Braided PE fishing line 0.6 mm (~30 kg),1,5.00,5.00,https://www.aliexpress.com/w/wholesale-braided-pe-fishing-line.html,To buy,Tendons
+Mechanical,Steel rod 3 mm x 1 m,1,3.00,3.00,https://www.aliexpress.com/w/wholesale-3mm-steel-rod.html,To buy,"Finger joint pins, cut to length"
+Mechanical,Elastic cord / small extension springs,1,2.00,2.00,https://www.aliexpress.com/w/wholesale-elastic-cord-1mm.html,To buy,Extensor tendon take-up
+Mechanical,M3 screw assortment (6-12 mm),1,5.00,5.00,https://www.aliexpress.com/w/wholesale-m3-screw-assortment.html,To buy,"Shell, mounts, servo bay"
+Mechanical,M2 self-tapping screws,1,2.00,2.00,https://www.aliexpress.com/w/wholesale-m2-self-tapping-screw.html,To buy,SG90 mount
+Mechanical,Zip ties + double-sided tape + velcro strap,1,3.00,3.00,https://www.aliexpress.com/w/wholesale-velcro-strap.html,To buy,XL4015 + MyoWare mount
+Mechanical,Superglue,1,2.00,2.00,https://www.aliexpress.com/w/wholesale-super-glue.html,To buy,Tendon knots
+Tools,Solder wire + flux + wick,1,8.00,8.00,https://www.aliexpress.com/w/wholesale-solder-flux-kit.html,To buy,
+
+,TOTAL (all items),,,368.92,,,
+,Still to buy,,,210.64,,,
