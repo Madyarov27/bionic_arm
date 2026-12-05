@@ -1,0 +1,44 @@
+Category,Item,Description,Qty,Unit price (USD),Total (USD),Link,Status
+PCB,Custom PCB (JLCPCB 2-layer 56x90 mm),Main control board; design files in /pcb (order Y2-14248109A),5,0.80,4.00,https://jlcpcb.com,Owned (paid)
+PCB,PCB 24h build upgrade,Faster fabrication to make the Dec 11 deadline,1,7.60,7.60,https://jlcpcb.com,Owned (paid)
+Shipping,JLCPCB DHL shipping,PCB delivery to Tashkent,1,41.71,41.71,https://jlcpcb.com,Owned (paid)
+Electronics,ESP32-S3-WROOM-1-N8 (C2913198),Microcontroller module (1 spare),2,4.91,9.82,https://www.lcsc.com/product-detail/C2913198.html,Owned (paid)
+Electronics,USB-C HRO TYPE-C-31-M-12 (C165948),USB-C port for programming / power,5,0.17,0.85,https://www.lcsc.com/product-detail/C165948.html,Owned (paid)
+Electronics,AMS1117-3.3 (C6186),3.3 V regulator for the ESP32,5,0.20,1.00,https://www.lcsc.com/product-detail/C6186.html,Owned (paid)
+Electronics,SS14 Schottky diode (C2480),Power OR-ing between battery and USB,50,0.019,0.95,https://www.lcsc.com/product-detail/C2480.html,Owned (paid)
+Electronics,LED 0805 (C84256),Status LED,50,0.013,0.65,https://www.lcsc.com/product-detail/C84256.html,Owned (paid)
+Electronics,10k resistor 0805 (C17414),Pull-ups / flex sensor dividers,100,0.003,0.30,https://www.lcsc.com/product-detail/C17414.html,Owned (paid)
+Electronics,100k resistor 0805 (C149504),Battery voltage divider,100,0.004,0.40,https://www.lcsc.com/product-detail/C149504.html,Owned (paid)
+Electronics,33k resistor 0805 (C17633),Battery voltage divider,100,0.003,0.30,https://www.lcsc.com/product-detail/C17633.html,Owned (paid)
+Electronics,5.1k resistor 0805 (C27834),USB-C CC pull-downs,100,0.003,0.30,https://www.lcsc.com/product-detail/C27834.html,Owned (paid)
+Electronics,1k resistor 0805 (C17513),LED current limit,100,0.003,0.30,https://www.lcsc.com/product-detail/C17513.html,Owned (paid)
+Electronics,330R resistor 0805 (C17630),RGB data line,100,0.005,0.50,https://www.lcsc.com/product-detail/C17630.html,Owned (paid)
+Electronics,100nF capacitor 0805 (C49678),Decoupling,20,0.014,0.28,https://www.lcsc.com/product-detail/C49678.html,Owned (paid)
+Electronics,1uF capacitor 0805 25V (C1712),EN reset delay / decoupling,60,0.031,1.86,https://www.lcsc.com/product-detail/C1712.html,Owned (paid)
+Electronics,10uF capacitor 0805 (C15850),Regulator input / ESP32 bulk,20,0.031,0.62,https://www.lcsc.com/product-detail/C15850.html,Owned (paid)
+Electronics,22uF capacitor 0805 (C45783),Regulator output,20,0.092,1.84,https://www.lcsc.com/product-detail/C45783.html,Owned (paid)
+Electronics,1000uF 10V radial capacitor (C2837828),Servo power rail buffer,10,0.062,0.62,https://www.lcsc.com/product-detail/C2837828.html,Owned (paid)
+Electronics,Screw terminal 2P 5.08 mm (C8465),Battery (J2) and servo power (J18) inputs,5,0.12,0.60,https://www.lcsc.com/product-detail/C8465.html,Owned (paid)
+Electronics,Pin header 1x40 2.54 mm (C2337),Servo / sensor headers,5,0.16,0.80,https://www.lcsc.com/product-detail/C2337.html,Owned (paid)
+Electronics,Tactile switch 6x6 THT (C136685),Reset / boot buttons,10,0.043,0.43,https://www.lcsc.com/product-detail/C136685.html,Owned (paid)
+Shipping,LCSC DHL shipping,Component delivery to Tashkent (order WM2611280339),1,53.05,53.05,https://www.lcsc.com,Owned (paid)
+Power,XL4015 5A DC-DC buck module,"Servo power, set to ~6 V (local: electron.uz, 15 000 UZS)",1,1.20,1.20,https://electron.uz/product/5a-xl4015-dc-dc-%d0%bf%d0%be%d0%bd%d0%b8%d0%b6%d0%b0%d1%8e%d1%89%d0%b0%d1%8f-%d1%80%d0%b5%d0%b3%d1%83%d0%bb%d0%b8%d1%80%d1%83%d0%b5%d0%bc%d0%b0%d1%8f-%d0%bc%d0%be%d1%89%d0%bd%d0%be%d1%81%d1%82%d1%8c/,Owned
+Power,AOVOLT 2S 7.4V 5200mAh LiPo (XT60),Main battery,1,25.00,25.00,https://www.aliexpress.com/w/wholesale-2s-lipo-5200mah-hard-case.html,Owned (paid)
+Power,2S LiPo balance charger,Charging the battery safely,1,15.00,15.00,https://www.aliexpress.com/w/wholesale-lipo-balance-charger.html,Owned
+Power,XT60 connectors + inline power switch,Battery connection and on/off switch,1,3.00,3.00,https://www.aliexpress.com/w/wholesale-xt60-switch.html,Owned
+Power,Silicone wire 18AWG + 22AWG,Power wiring (18AWG) and sensor wiring (22AWG) in the forearm,1,4.00,4.00,https://www.aliexpress.com/w/wholesale-silicone-wire-18awg.html,Owned
+Actuators,MG995 metal-gear servo,"Finger + thumb curl, in the forearm (lab servos, borrowed)",5,3.15,15.75,https://www.olx.uz/d/obyavlenie/mg995-servo-motor-robototexnika-uchun-ID4w7KE.html,Owned (borrowed)
+Actuators,SG90 micro servo,Thumb swing across the palm,1,1.50,1.50,https://www.aliexpress.com/w/wholesale-sg90-servo.html,Owned (paid)
+Sensors,CJMCU-8232 (AD8232) ECG/EMG module,"Muscle sensor (AD8232), already owned",1,3.00,3.00,https://www.aliexpress.com/w/wholesale-ad8232-module.html,Owned (paid)
+Sensors,Gel electrodes (50 pack),Skin electrodes for the muscle sensor,1,4.00,4.00,https://aliexpress.ru/item/1005006023093811.html,Owned
+Mechanical,Tendons: dental floss,Tendons,1,0.00,0.00,,Owned (dental floss / lab wire)
+Mechanical,Elastic cord 1 mm / small extension springs,Take-up on the extensor tendons,1,2.00,2.00,https://www.aliexpress.com/w/wholesale-elastic-cord-1mm.html,Owned
+Mechanical,M3 screw assortment (6-12 mm),"Shell, mounts, servo bay, servo tabs",1,5.00,5.00,https://www.aliexpress.com/w/wholesale-m3-screw-assortment.html,Owned
+Mechanical,M2 self-tapping screws,SG90 mount,1,2.00,2.00,https://www.aliexpress.com/w/wholesale-m2-self-tapping-screw.html,Owned
+Mechanical,Zip ties + double-sided tape + velcro strap,"XL4015 mount, sensor mount and strap",1,3.00,3.00,https://www.aliexpress.com/w/wholesale-velcro-strap.html,Owned
+Mechanical,Superglue,Securing tendon knots,1,2.00,2.00,https://www.aliexpress.com/w/wholesale-super-glue.html,Owned
+Tools,Solder wire + flux + wick,Assembling the PCB,1,8.00,8.00,https://www.aliexpress.com/w/wholesale-solder-flux-kit.html,Owned (have soldering kit)
+
+,Total (all items),,,,223.23,,
+,Already owned / paid,,,,223.23,,
+,Funding requested (To buy),,,,0.00,,
