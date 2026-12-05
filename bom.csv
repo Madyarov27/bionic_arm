@@ -1,0 +1,38 @@
+Category,Item,Description,Qty,Unit price (USD),Total (USD),Link,Status
+PCB,Custom PCB (JLCPCB 2-layer 56x90 mm),Main control board,5,0.80,4.00,https://jlcpcb.com,Owned
+PCB,PCB 24h build upgrade,Faster PCB fabrication,1,7.60,7.60,https://jlcpcb.com,Owned
+Shipping,JLCPCB DHL shipping,PCB delivery,1,41.71,41.71,https://jlcpcb.com,Owned
+Electronics,ESP32-S3-WROOM-1-N8 (C2913198),Microcontroller,2,4.91,9.82,https://www.lcsc.com/product-detail/C2913198.html,Owned
+Electronics,USB-C HRO TYPE-C-31-M-12 (C165948),USB-C port,5,0.17,0.85,https://www.lcsc.com/product-detail/C165948.html,Owned
+Electronics,AMS1117-3.3 (C6186),3.3 V regulator,5,0.20,1.00,https://www.lcsc.com/product-detail/C6186.html,Owned
+Electronics,SS14 Schottky diode (C2480),Power diode,50,0.019,0.95,https://www.lcsc.com/product-detail/C2480.html,Owned
+Electronics,LED 0805 (C84256),Status LED,50,0.013,0.65,https://www.lcsc.com/product-detail/C84256.html,Owned
+Electronics,10k resistor 0805 (C17414),Pull-up resistors,100,0.003,0.30,https://www.lcsc.com/product-detail/C17414.html,Owned
+Electronics,100k resistor 0805 (C149504),Battery voltage divider,100,0.004,0.40,https://www.lcsc.com/product-detail/C149504.html,Owned
+Electronics,33k resistor 0805 (C17633),Battery voltage divider,100,0.003,0.30,https://www.lcsc.com/product-detail/C17633.html,Owned
+Electronics,5.1k resistor 0805 (C27834),USB-C CC resistors,100,0.003,0.30,https://www.lcsc.com/product-detail/C27834.html,Owned
+Electronics,1k resistor 0805 (C17513),LED resistor,100,0.003,0.30,https://www.lcsc.com/product-detail/C17513.html,Owned
+Electronics,330R resistor 0805 (C17630),RGB data line resistor,100,0.005,0.50,https://www.lcsc.com/product-detail/C17630.html,Owned
+Electronics,100nF capacitor 0805 (C49678),Decoupling capacitor,20,0.014,0.28,https://www.lcsc.com/product-detail/C49678.html,Owned
+Electronics,1uF capacitor 0805 25V (C1712),Decoupling capacitor,60,0.031,1.86,https://www.lcsc.com/product-detail/C1712.html,Owned
+Electronics,10uF capacitor 0805 (C15850),Bulk capacitor,20,0.031,0.62,https://www.lcsc.com/product-detail/C15850.html,Owned
+Electronics,22uF capacitor 0805 (C45783),Regulator output capacitor,20,0.092,1.84,https://www.lcsc.com/product-detail/C45783.html,Owned
+Electronics,1000uF 10V radial capacitor (C2837828),Servo power capacitor,10,0.062,0.62,https://www.lcsc.com/product-detail/C2837828.html,Owned
+Electronics,Screw terminal 2P 5.08 mm (C8465),Power input terminals,5,0.12,0.60,https://www.lcsc.com/product-detail/C8465.html,Owned
+Electronics,Pin header 1x40 2.54 mm (C2337),Servo and sensor headers,5,0.16,0.80,https://www.lcsc.com/product-detail/C2337.html,Owned
+Electronics,Tactile switch 6x6 THT (C136685),Reset and boot buttons,10,0.043,0.43,https://www.lcsc.com/product-detail/C136685.html,Owned
+Shipping,LCSC DHL shipping,Component delivery,1,53.05,53.05,https://www.lcsc.com,Owned
+Power,XL4015 5A DC-DC buck module,Servo power regulator,1,1.20,1.20,https://electron.uz/product/5a-xl4015-dc-dc-%d0%bf%d0%be%d0%bd%d0%b8%d0%b6%d0%b0%d1%8e%d1%89%d0%b0%d1%8f-%d1%80%d0%b5%d0%b3%d1%83%d0%bb%d0%b8%d1%80%d1%83%d0%b5%d0%bc%d0%b0%d1%8f-%d0%bc%d0%be%d1%89%d0%bd%d0%be%d1%81%d1%82%d1%8c/,Owned
+Power,AOVOLT 2S 7.4V 5200mAh LiPo (XT60),Main battery,1,33.60,33.60,https://electron.uz/?product=lipo-%D0%B0%D0%BA%D0%BA%D1%83%D0%BC%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80-74v-6500mah-2s-50c-xt60,Owned
+Power,2S LiPo balance charger,Battery charger,1,24.00,24.00,https://electron.uz/?product=imax-b6-%D0%BF%D1%80%D0%BE%D1%84%D0%B5%D1%81%D1%81%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5-%D0%B7%D0%B0%D1%80%D1%8F%D0%B4%D0%BD%D0%BE%D0%B5-%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81,Owned
+Actuators,MG995 metal-gear servo,Finger servos,5,3.15,15.75,https://www.olx.uz/d/obyavlenie/mg995-servo-motor-robototexnika-uchun-ID4w7KE.html,Owned
+Actuators,SG90 micro servo,Thumb servo,1,1.60,1.60,https://electron.uz/?product=sg90-180-360-degrees-servo-motor,Owned
+Sensors,CJMCU-8232 (AD8232) ECG/EMG module,Muscle sensor,1,24.41,24.41,https://www.sparkfun.com/products/12650,Owned
+Sensors,Gel electrodes (50 pack),Skin electrodes,1,4.00,4.00,https://aliexpress.ru/item/1005006023093811.html,Owned
+Mechanical,M3 screw assortment (6-12 mm),Assembly screws,1,0.16,0.16,https://electron.uz/product/m3x10-%D0%B2%D0%B8%D0%BD%D1%82-%D1%81-%D0%BF%D0%BE%D0%BB%D1%83%D0%BA%D1%80%D1%83%D0%B3%D0%BB%D0%BE%D0%B9-%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2%D0%BA%D0%BE%D0%B9/,Owned
+Mechanical,Superglue,Tendon knots,1,0.80,0.80,https://electron.uz/?product=js-50-%D1%81%D1%83%D0%BF%D0%B5%D1%80%D0%BA%D0%BB%D0%B5%D0%B9,Owned
+Tools,Solder wire + flux + wick,PCB assembly,1,2.40,2.40,https://electron.uz/?product=pengfa-40-%C2%B150g-0-8mm-%D0%BE%D0%BB%D0%BE%D0%B2%D0%BE-%D0%BF%D1%80%D0%B8%D0%BF%D0%BE%D0%B9,Owned
+
+,Total (all items),,,,236.70,,
+,Already owned / paid,,,,236.70,,
+,Funding requested (To buy),,,,0.00,,
