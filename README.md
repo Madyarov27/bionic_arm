@@ -24,6 +24,10 @@ Components:
 
 In case you don't want to order custom PCB, you have an option to use PCA9685 for servo control, and the standard ESP32 DevBoard. 
 
+CAD overview:
+<img width="687" height="625" alt="image" src="https://github.com/user-attachments/assets/ebc06bde-f61f-4891-9723-31a3a3647aa2" />
+<img width="710" height="617" alt="image" src="https://github.com/user-attachments/assets/a8d3e9ce-9be3-4cad-9ded-5c20e4fd0a5d" />
+
 
 The PCBA is based on the following: 
 ESP32-S3 module (WROOM): the microcontroller that runs the firmware
