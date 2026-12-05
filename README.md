@@ -22,7 +22,7 @@ Components:
    Zip ties
    Superglue
 
-
+In case you don't want to order custom PCB, you have an option to use PCA9685 for servo control, and the standard ESP32 DevBoard. 
 
 
 The PCBA is based on the following: 
@@ -38,5 +38,10 @@ RGB LED header (J11) on GPIO41
 Muscle sensor header 
 FSR header 
 
-
-Something that I think is important to state is that the CAD will probably change slightly after submission. I will add new shafts for wires so its not chaotic and doesnt interfere with tendons, and might also add servo for wrist movement. I will of course update the github repo data to provide up-to-date information about my project. Also, I will likely will not have the myoware muscle sensor 2.0 with me by the time it's the event in Shenzhen, so I will have to use CJMCU-8232 as a substitute, which works fine but not ideal for long term use. Another thing is that I used AI for quick firmware code. I will fix it very soon. 
+Board rendering:
+<img width="823" height="597" alt="image" src="https://github.com/user-attachments/assets/631a2e95-fdcb-459e-a869-7783f48ec95d" />
+<img width="617" height="421" alt="image" src="https://github.com/user-attachments/assets/c79dc88c-6596-4fe0-9ad7-37c5a38bea57" />
+PCB:
+<img width="894" height="1226" alt="pcb_render" src="https://github.com/user-attachments/assets/7b4946ca-f9cf-4f12-af0e-bdbdd841d7e5" />
+Schematics:
+<img width="1280" height="835" alt="schematics" src="https://github.com/user-attachments/assets/f747f406-7c43-4759-b478-8c5d2bde8f9b" />
