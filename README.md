@@ -12,11 +12,11 @@ Components:
   • Jumper wires
   • LED, buttons x3, and RGB LED
   
-3. Actuators
+2. Actuators
    • 5x MG995 servos
    • 1x MG90 or SG90 servo
    
-5. Mechanical
+3. Mechanical
    • Tendons: thin steel wire or dental floss
    • Elastic cord
    • ~20 M3 screws
