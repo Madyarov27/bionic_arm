@@ -3,26 +3,26 @@ My project is a bionic arm designed for disabled people, and hobbyists alike loo
 I started this project because it is an uncommon combination of technical complexity, genuine usefulness to people in need, and feasibility in execution for someone diligent and stubborn. It is a way better hobbyist milestone than say, an RC car, a drone, or a hexapod. 
 
 Components:
-1. Electronics
-  • ~330–400 grams of 3d printer filament. Preferably PETG if someone is going to seriously use the arm, and a larger printer like Bambu Lab P1S so plate fits every part comfortably.
-  • AD8232 ECG sensor + gel electrode pads. 
-  • XL4015 buck converter. 
-  • 2S LiPo battery + its charger
-  • XT60 connector + power switch. 
-  • Jumper wires
-  • LED, buttons x3, and RGB LED
+• Electronics
+  1. ~330–400 grams of 3d printer filament. Preferably PETG if someone is going to seriously use the arm, and a larger printer like Bambu Lab P1S so plate fits every part comfortably.
+  2. AD8232 ECG sensor + gel electrode pads. 
+  3. XL4015 buck converter. 
+  4. 2S LiPo battery + its charger
+  5. XT60 connector + power switch. 
+  6. Jumper wires
+  7. LED, buttons x3, and RGB LED
   
-2. Actuators
-   • 5x MG995 servos
-   • 1x MG90 or SG90 servo
+• Actuators
+  1. 5x MG995 servos
+  2. 1x MG90 or SG90 servo
    
-3. Mechanical
-   • Tendons: thin steel wire or dental floss
-   • Elastic cord
-   • ~20 M3 screws
-   • ~10 M2 self-tapping screws
-   • Zip ties
-   • Superglue
+• Mechanical
+   1. Tendons: thin steel wire or dental floss
+   2. Elastic cord
+   3. ~20 M3 screws
+   4. ~10 M2 self-tapping screws
+   5. Zip ties
+   6. Superglue
 
 In case you don't want to order custom PCB, you have an option to use PCA9685 for servo control, and the standard ESP32 DevBoard. 
 
