@@ -5,21 +5,35 @@ I started this project because it is an uncommon combination of technical comple
 Components:
 1. Electronics
   ~330–400 grams of 3d printer filament. Preferably PETG if someone is going to seriously use the arm, and a larger printer like Bambu Lab P1S so plate fits every part comfortably.
+
   AD8232 ECG sensor + gel electrode pads. 
+  
   XL4015 buck converter. 
+  
   2S LiPo battery + its charger
+  
   XT60 connector + power switch. 
+  
   Jumper wires
+  
   LED, buttons x3, and RGB LED
-2. Actuators
+  
+3. Actuators
    5x MG995 servos
+   
    1x MG90 or SG90 servo
-3. Mechanical
+   
+5. Mechanical
    Tendons: thin steel wire or dental floss
+   
    Elastic cord
-   ~20 M3 screws 
+   
+   ~20 M3 screws
+   
    ~10 M2 self-tapping screws
+   
    Zip ties
+   
    Superglue
 
 In case you don't want to order custom PCB, you have an option to use PCA9685 for servo control, and the standard ESP32 DevBoard. 
