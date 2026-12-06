@@ -45,6 +45,8 @@ The PCB is based on the following:
 11. FSR header 
 12. Board rendering:
 
+...and many more small stuff
+
 Visuals:
 
 <img width="823" height="597" alt="image" src="https://github.com/user-attachments/assets/631a2e95-fdcb-459e-a869-7783f48ec95d" />
