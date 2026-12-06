@@ -29,17 +29,27 @@ CAD overview:
 <img width="710" height="617" alt="image" src="https://github.com/user-attachments/assets/a8d3e9ce-9be3-4cad-9ded-5c20e4fd0a5d" />
 
 
-The PCBA is based on the following: 
+The PCB is based on the following: 
 ESP32-S3 module (WROOM): the microcontroller that runs the firmware
+
 USB-C port: programming and serial monitor
+
 AMS1117 regulator: turns voltage into 3.3V for the ESP32 and sensor. 
+
 J2 screw terminal: battery input
+
 J18 screw terminal: servo power 
+
 1000 uF capacitors: smooth the servo power when servos jump. 
+
 6 servo headers 
+
 Status LED on GPIO18
+
 RGB LED header (J11) on GPIO41
+
 Muscle sensor header 
+
 FSR header 
 
 Board rendering:
