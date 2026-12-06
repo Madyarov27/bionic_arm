@@ -26,38 +26,29 @@ Components:
 
 In case you don't want to order custom PCB, you have an option to use PCA9685 for servo control, and the standard ESP32 DevBoard. 
 
-CAD overview:
-<img width="687" height="625" alt="image" src="https://github.com/user-attachments/assets/ebc06bde-f61f-4891-9723-31a3a3647aa2" />
-<img width="710" height="617" alt="image" src="https://github.com/user-attachments/assets/a8d3e9ce-9be3-4cad-9ded-5c20e4fd0a5d" />
+• CAD overview:
+  <img width="687" height="625" alt="image" src="https://github.com/user-attachments/assets/ebc06bde-f61f-4891-9723-31a3a3647aa2" />
+  <img width="710" height="617" alt="image" src="https://github.com/user-attachments/assets/a8d3e9ce-9be3-4cad-9ded-5c20e4fd0a5d" />
 
 
 The PCB is based on the following: 
-ESP32-S3 module (WROOM): the microcontroller that runs the firmware
+1. ESP32-S3 module (WROOM): the microcontroller that runs the firmware
+2. USB-C port: programming and serial monitor
+3. AMS1117 regulator: turns voltage into 3.3V for the ESP32 and sensor. 
+4. J2 screw terminal: battery input
+5. J18 screw terminal: servo power 
+6. 1000 uF capacitors: smooth the servo power when servos jump. 
+7. servo headers 
+8. Status LED on GPIO18
+9. RGB LED header (J11) on GPIO41
+10. Muscle sensor header 
+11. FSR header 
+12. Board rendering:
 
-USB-C port: programming and serial monitor
+Visuals:
 
-AMS1117 regulator: turns voltage into 3.3V for the ESP32 and sensor. 
-
-J2 screw terminal: battery input
-
-J18 screw terminal: servo power 
-
-1000 uF capacitors: smooth the servo power when servos jump. 
-
-6 servo headers 
-
-Status LED on GPIO18
-
-RGB LED header (J11) on GPIO41
-
-Muscle sensor header 
-
-FSR header 
-
-Board rendering:
 <img width="823" height="597" alt="image" src="https://github.com/user-attachments/assets/631a2e95-fdcb-459e-a869-7783f48ec95d" />
 <img width="617" height="421" alt="image" src="https://github.com/user-attachments/assets/c79dc88c-6596-4fe0-9ad7-37c5a38bea57" />
-PCB:
 <img width="894" height="1226" alt="pcb_render" src="https://github.com/user-attachments/assets/7b4946ca-f9cf-4f12-af0e-bdbdd841d7e5" />
 Schematics:
 <img width="1280" height="835" alt="schematics" src="https://github.com/user-attachments/assets/f747f406-7c43-4759-b478-8c5d2bde8f9b" />
