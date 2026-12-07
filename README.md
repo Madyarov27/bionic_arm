@@ -49,8 +49,10 @@ The PCB is based on the following:
 
 Visuals:
 
-<img width="823" height="597" alt="image" src="https://github.com/user-attachments/assets/631a2e95-fdcb-459e-a869-7783f48ec95d" />
-<img width="617" height="421" alt="image" src="https://github.com/user-attachments/assets/c79dc88c-6596-4fe0-9ad7-37c5a38bea57" />
+<img width="692" height="650" alt="image" src="https://github.com/user-attachments/assets/49bcce47-bd57-4a71-885b-2f4fd7dc072b" />
+
+<img width="600" height="630" alt="image" src="https://github.com/user-attachments/assets/ae82d36e-eb44-4117-a9b3-4b7c6a24d860" />
+
 <img width="894" height="1226" alt="pcb_render" src="https://github.com/user-attachments/assets/7b4946ca-f9cf-4f12-af0e-bdbdd841d7e5" />
 Schematics:
 <img width="1280" height="835" alt="schematics" src="https://github.com/user-attachments/assets/f747f406-7c43-4759-b478-8c5d2bde8f9b" />
