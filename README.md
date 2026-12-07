@@ -27,8 +27,10 @@ Components:
 In case you don't want to order custom PCB, you have an option to use PCA9685 for servo control, and the standard ESP32 DevBoard. 
 
 • CAD overview:
-  <img width="687" height="625" alt="image" src="https://github.com/user-attachments/assets/ebc06bde-f61f-4891-9723-31a3a3647aa2" />
-  <img width="710" height="617" alt="image" src="https://github.com/user-attachments/assets/a8d3e9ce-9be3-4cad-9ded-5c20e4fd0a5d" />
+  
+<img width="692" height="650" alt="image" src="https://github.com/user-attachments/assets/49bcce47-bd57-4a71-885b-2f4fd7dc072b" />
+
+<img width="600" height="630" alt="image" src="https://github.com/user-attachments/assets/ae82d36e-eb44-4117-a9b3-4b7c6a24d860" />
 
 
 The PCB is based on the following: 
@@ -48,10 +50,10 @@ The PCB is based on the following:
 ...and many more small stuff
 
 Visuals:
+<img width="909" height="569" alt="image" src="https://github.com/user-attachments/assets/20dc330c-d962-49e5-8ab0-1a12aac7e3fa" />
+<img width="982" height="595" alt="image" src="https://github.com/user-attachments/assets/7e380d0a-d95b-412e-be4b-2cac937e4f68" />
 
-<img width="692" height="650" alt="image" src="https://github.com/user-attachments/assets/49bcce47-bd57-4a71-885b-2f4fd7dc072b" />
 
-<img width="600" height="630" alt="image" src="https://github.com/user-attachments/assets/ae82d36e-eb44-4117-a9b3-4b7c6a24d860" />
 
 <img width="894" height="1226" alt="pcb_render" src="https://github.com/user-attachments/assets/7b4946ca-f9cf-4f12-af0e-bdbdd841d7e5" />
 Schematics:
